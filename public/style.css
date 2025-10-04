@@ -1,56 +1,147 @@
-/* style.css */
+/* General */
 body {
-  font-family: Arial, sans-serif;
-  text-align: center;
-  background-color: #f9f9f9;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   margin: 0;
   padding: 0;
+  background: linear-gradient(to bottom, #ffffff, #ffffff);
   color: #333;
 }
 
-header img.logo {
-  width: 150px;
-  margin: 20px auto;
-  display: block;
+/* Header */
+header {
+  position: relative;
+  text-align: center;
+  color: white;
 }
 
 header img.banner {
   width: 100%;
-  max-height: 300px;
+  max-height: 400px;
   object-fit: cover;
+  filter: brightness(80%);
 }
 
+header .logo {
+  width: 120px;
+  position: absolute;
+  top: 20px;
+  left: 20px;
+}
+
+/* Hero Text */
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.hero-text h1 {
+  font-size: 2.5em;
+  color: #fff;
+  margin: 0;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+}
+
+.hero-text p {
+  font-size: 1.2em;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+}
+
+/* Navigation */
 nav {
-  margin: 15px 0;
+  background-color: #b22222;
+  padding: 12px 0;
+  text-align: center;
 }
 
 nav a {
-  color: #b22222;
+  color: #fff;
+  margin: 0 15px;
   text-decoration: none;
   font-weight: bold;
-  margin: 0 12px;
-  font-size: 18px;
 }
 
 nav a:hover {
   text-decoration: underline;
 }
 
-h1 {
+/* Sections */
+section {
+  padding: 50px 20px;
+  max-width: 1000px;
+  margin: auto;
+  text-align: center;
+}
+
+section h2 {
+  font-size: 2em;
+  color: #b22222;
+  margin-bottom: 30px;
+}
+
+/* Event Cards */
+.events-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.event-card {
+  background-color: #fff;
+  border-radius: 10px;
+  width: 250px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.2s;
+}
+
+.event-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.event-card:hover {
+  transform: scale(1.05);
+}
+
+.event-card h3 {
+  margin: 10px 0;
   color: #b22222;
 }
 
-button {
-  padding: 10px 20px;
-  margin: 5px;
-  font-size: 16px;
-  background-color: #7e0b0b;
-  color: #fff;
-  border: none;
-  border-radius: 5px;
-  cursor: pointer;
+.event-card p {
+  padding: 0 10px 10px 10px;
+  font-size: 0.95em;
 }
 
-button:hover {
+/* Contact Buttons */
+.contact-buttons {
+  margin-top: 20px;
+}
+
+.contact-buttons button {
+  background-color: #b22222;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  margin: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1em;
+}
+
+.contact-buttons button:hover {
   background-color: #8b1a1a;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+  .events-container {
+    flex-direction: column;
+    align-items: center;
+  }
 }
